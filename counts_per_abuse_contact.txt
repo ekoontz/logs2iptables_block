@@ -2,6 +2,7 @@
       1 abuse@hostodo.com
       1 abuse@ipxo.com
       1 abusencc@interserver.net
+      1 abuse@zap-hosting.com
       1 sajad.note@gmail.com
       2 abuse@ovh.us
       4 abuse@ovh.net
