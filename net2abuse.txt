@@ -1,8 +1,11 @@
+38.89.139.0                     abuse@cogentco.com
 40.160.87.0                     abuse@ovh.us noc@ovh.net
 51.195.151.0                   abuse@ovh.net
 51.195.222.0                   abuse@ovh.net
 57.129.128.0                   abuse@ovh.net   abuse@ripe.net
+57.129.128.0                   abuse@ovh.net   abuse@ripe.net
 57.129.153.0                   abuse@ovh.net   abuse@ripe.net
+57.129.175.0                   abuse@ovh.net   abuse@ripe.net
 57.129.193.0                   abuse@ovh.net   abuse@ripe.net
 57.129.194.0                   abuse@ovh.net   abuse@ripe.net
 57.129.195.0                   abuse@ovh.net   abuse@ripe.net
