@@ -17,3 +17,4 @@
 185.209.42.0                   sajad.note@gmail.com
 192.64.86.0                     abusencc@interserver.net bgoldin@hotmail.com
 193.3.174.0                    abuse@greenserver.io
+198.23.233.0                    net-abuse-global@hostpapa.com reportabuse@racknerd.com
