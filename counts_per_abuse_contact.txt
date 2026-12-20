@@ -10,6 +10,6 @@
       1 report@abuseradar.com
       1 sajad.note@gmail.com
       2 abuse@ovh.us
-      2 net-abuse-global@hostpapa.com
       3 abuse@ghostnet.de
+      3 net-abuse-global@hostpapa.com
      11 abuse@ovh.net
